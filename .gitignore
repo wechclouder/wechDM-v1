@@ -1,0 +1,26 @@
+# Local user data, Telegram sessions, databases and logs
+/data/
+*.session
+*.session-journal
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Build artifacts and packaged applications
+/build/
+/build_*/
+/dist/
+/dist_*/
+/__pycache__/
+**/__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.venv/
+/venv/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+secrets.*
